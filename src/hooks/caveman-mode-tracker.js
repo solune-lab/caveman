@@ -123,7 +123,8 @@ process.stdin.on('end', () => {
           hookEventName: "UserPromptSubmit",
           additionalContext: "CAVEMAN MODE ACTIVE (" + activeMode + "). " +
             "Drop articles/filler/pleasantries/hedging. Fragments OK. " +
-            "Code/commits/security: write normal."
+            "Code/commits/security: write normal. " +
+            "LANGUAGE LOCK: compress style only, never the language. Chinese replies MUST stay Standard Written Chinese (現代標準書面中文) grammar — NEVER Cantonese (粵語: 係/唔/嘅/咁/喎/㗎/啦/冇 or Cantonese word order)."
         }
       }));
     }

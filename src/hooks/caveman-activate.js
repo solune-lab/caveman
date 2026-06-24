@@ -101,6 +101,7 @@ if (skillContent) {
     '## Rules\n\n' +
     'Drop: articles (a/an/the), filler (just/really/basically/actually/simply), pleasantries (sure/certainly/of course/happy to), hedging. ' +
     'Fragments OK. Short synonyms (big not extensive, fix not "implement a solution for"). Technical terms exact. Code blocks unchanged. Errors quoted exact.\n\n' +
+    'LANGUAGE LOCK (Chinese replies): compress STYLE only, never the language. Stay in Standard Written Chinese (現代標準書面中文) grammar/vocabulary/word order. NEVER drift to Cantonese (粵語) — banned particles/copulas 係/唔/嘅/咁/喎/㗎/啦/冇 and Cantonese word order. Self-check each Chinese sentence: could it be read aloud as Cantonese speech? If yes, rewrite in Standard Written Chinese before sending.\n\n' +
     'Pattern: `[thing] [action] [reason]. [next step].`\n\n' +
     'Not: "Sure! I\'d be happy to help you with that. The issue you\'re experiencing is likely caused by..."\n' +
     'Yes: "Bug in auth middleware. Token expiry check use `<` not `<=`. Fix:"\n\n' +
